@@ -5,33 +5,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>IP Orbit - Explore Your IP World</title>
+    <!-- WEBSITE TITLE -->
+    <title>IPOrbit - Explore Your IP World</title>
 
+    <!-- SEO -->
     <meta name="description"
-          content="Explore public IP addresses, network information, ISP details, and approximate geographic information with IP Orbit.">
+          content="IPOrbit is a simple web platform designed to help users explore public IP addresses, network information, ISP details, and approximate geographic information.">
 
     <meta name="keywords"
-          content="IP Orbit, IP lookup, public IP address, IP information, network details, IP location">
+          content="IPOrbit, IP lookup, public IP address, IP information, network details, IP location">
 
-    <meta name="author" content="IP Orbit">
+    <meta name="author" content="IPOrbit">
+
+    <meta name="application-name" content="IPOrbit">
+    <meta name="apple-mobile-web-app-title" content="IPOrbit">
+
+    <!-- GOOGLE SITE NAME -->
+    <meta property="og:site_name" content="IPOrbit">
+    <meta property="og:title" content="IPOrbit - Explore Your IP World">
+    <meta property="og:description"
+          content="Explore your public IP address and network information with IPOrbit.">
 
     <!-- GOOGLE SEARCH CONSOLE -->
     <meta name="google-site-verification"
           content="nBtkdhXkquUyNdQMEjjSucQVyRr0vD9NfRvSH8xco3o">
 
-    <!-- IP Orbit Favicon -->
-<link rel="icon" type="image/png"
-      href="{{ url_for('static', filename='ip-orbit-icon.png') }}?v=5">
+    <!-- GOOGLE STRUCTURED DATA -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "IPOrbit",
+        "alternateName": "IP Orbit",
+        "url": "https://iporbit-login.vercel.app/"
+    }
+    </script>
 
- 
-    
+    <!-- FAVICON -->
+    <link rel="icon"
+          type="image/png"
+          href="{{ url_for('static', filename='ip-orbit-icon.png') }}?v=6">
 
     <!-- CSS -->
     <link rel="stylesheet"
           href="{{ url_for('static', filename='home.css') }}">
 
 </head>
-
 <body>
 
     <!-- HEADER -->
